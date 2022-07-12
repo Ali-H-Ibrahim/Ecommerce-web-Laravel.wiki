@@ -25,3 +25,18 @@
 1. > * When the product is placed in the favourites, notifications are activated when an offer occurs on the product or when it becomes available
 
 ## Support all screens 💻📱
+
+
+# Installation method🚀
+### 📝Register the first admin to not make the registration interface for the admin to increase security for registration
+1. > * `php artisan migrate`
+1. > * `php artisan tinker`
+1. > * `$user = new App\User;`
+1. > * `$user->name = "ali";`
+1. > * `$user->email = "ali@gmail.com";`
+1. > * `$user->password=bcrypt('123456');`
+1. > * `$user->Admin=1;`
+1. > * `$user->save()`
+1. > * `php artisan serv`
+### 📒To register the rest of the administrator, we make him register as a normal user, and then the admin gives him the permissions as he wants
+
